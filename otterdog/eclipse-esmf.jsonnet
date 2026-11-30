@@ -221,6 +221,7 @@ orgs.newOrg('dt.esmf', 'eclipse-esmf') {
       workflows+: {
         default_workflow_permissions: "write",
       },
+      archived: true,
     },
     orgs.newRepo('esmf-sdk-js-schematics-demo') {
       allow_merge_commit: true,
@@ -235,6 +236,7 @@ orgs.newOrg('dt.esmf', 'eclipse-esmf') {
       workflows+: {
         default_workflow_permissions: "write",
       },
+      archived: true,
       environments: [
         orgs.newEnvironment('github-pages') {
           branch_policies+: [
